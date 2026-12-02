@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>NIST SP 800-171 Endpoint Audit Report</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; color: #1f2328; }
+  table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; font-size: 14px; }
+  th { background-color: #f6f8fa; }
+</style>
+</head>
+<body>
+  <h2>NIST SP 800-171 Endpoint Baseline Audit</h2>
+  <p>Generated: 2026-12-01 19:26:24</p>
+  <table>
+    <thead>
+      <tr><th>NIST Control</th><th>Check</th><th>Expected</th><th>Actual</th><th>Status</th><th>Remediation</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>3.13.1</td><td>Windows Firewall Profiles</td><td>All Profiles True</td><td>Domain:True, Private:True, Public:True</td><td style='color:#1b7f37;font-weight:bold;'>PASS</td><td>Enable all firewall profiles using Set-NetFirewallProfile.</td></tr>
+<tr><td>3.14.6</td><td>SMBv1 Client Feature</td><td>Disabled</td><td>Disabled</td><td style='color:#1b7f37;font-weight:bold;'>PASS</td><td>Disable SMB1Protocol via Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol.</td></tr>
+<tr><td>3.1.1</td><td>Local Guest Account</td><td>Disabled (Enabled=False)</td><td>Enabled=False</td><td style='color:#1b7f37;font-weight:bold;'>PASS</td><td>Disable Guest account via Disable-LocalUser -Name Guest.</td></tr>
+<tr><td>3.3.1</td><td>PowerShell Script Block Logging</td><td>1 (Enabled)</td><td>Not Set</td><td style='color:#cf222e;font-weight:bold;'>FAIL</td><td>Configure Script Block Logging in GPO under Administrative Templates > Windows Components > Windows PowerShell.</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

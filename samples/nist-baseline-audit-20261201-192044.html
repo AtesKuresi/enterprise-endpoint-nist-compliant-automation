@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>NIST SP 800-171 Endpoint Audit Report</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; color: #1f2328; }
+  table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; font-size: 14px; }
+  th { background-color: #f6f8fa; }
+</style>
+</head>
+<body>
+  <h2>NIST SP 800-171 Endpoint Baseline Audit</h2>
+  <p>Generated: 2026-12-01 19:20:44</p>
+  <table>
+    <thead>
+      <tr><th>NIST Control</th><th>Check</th><th>Expected</th><th>Actual</th><th>Status</th><th>Remediation</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>3.13.1</td><td>Windows Firewall (Domain/Private/Public)</td><td>All Profiles Enabled</td><td>Domain/Private Enabled; Public Disabled</td><td style='color:#cf222e;font-weight:bold;'>FAIL</td><td>Enable Public firewall profile via GPO or Set-NetFirewallProfile.</td></tr>
+<tr><td>3.14.6</td><td>SMBv1 Protocol Client</td><td>Disabled</td><td>Disabled</td><td style='color:#1b7f37;font-weight:bold;'>PASS</td><td>No action required.</td></tr>
+<tr><td>3.1.1</td><td>Built-in Guest Account</td><td>Disabled</td><td>Disabled</td><td style='color:#1b7f37;font-weight:bold;'>PASS</td><td>No action required.</td></tr>
+<tr><td>3.3.1</td><td>PowerShell Script Block Logging</td><td>Enabled (1)</td><td>Not Configured</td><td style='color:#cf222e;font-weight:bold;'>FAIL</td><td>Enable Module/Script Block Logging via Computer Configuration GPO.</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

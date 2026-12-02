@@ -1,0 +1,5 @@
+"Timestamp","Computer","ControlId","CheckName","Expected","Actual","Status","Remediation"
+"2026-12-01 19:26:23","DC","3.13.1","Windows Firewall Profiles","All Profiles True","Domain:True, Private:True, Public:True","PASS","Enable all firewall profiles using Set-NetFirewallProfile."
+"2026-12-01 19:26:24","DC","3.14.6","SMBv1 Client Feature","Disabled","Disabled","PASS","Disable SMB1Protocol via Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol."
+"2026-12-01 19:26:24","DC","3.1.1","Local Guest Account","Disabled (Enabled=False)","Enabled=False","PASS","Disable Guest account via Disable-LocalUser -Name Guest."
+"2026-12-01 19:26:24","DC","3.3.1","PowerShell Script Block Logging","1 (Enabled)","Not Set","FAIL","Configure Script Block Logging in GPO under Administrative Templates > Windows Components > Windows PowerShell."
